@@ -1,0 +1,326 @@
+{
+  "@@locale": "ar",
+  "appName": "كفالتي",
+  "tagline": "فواتيرك وكفالاتك في مكان واحد",
+  "switchLanguage": "English",
+  "loginTitle": "أهلًا بعودتك",
+  "registerTitle": "حساب جديد",
+  "emailLabel": "البريد الإلكتروني",
+  "passwordLabel": "كلمة السر",
+  "passwordHint": "10 أحرف أو أكثر",
+  "showPassword": "إظهار كلمة السر",
+  "hidePassword": "إخفاء كلمة السر",
+  "loginAction": "دخول",
+  "registerAction": "إنشاء الحساب",
+  "goToRegister": "ما عندك حساب؟ أنشئ واحدًا",
+  "goToLogin": "عندك حساب؟ ادخل من هنا",
+  "emailInvalid": "اكتب بريدًا إلكترونيًا صحيحًا",
+  "passwordRequired": "اكتب كلمة السر",
+  "passwordTooShort": "كلمة السر لازم تكون 10 أحرف أو أكثر",
+  "errorInvalidCredentials": "البريد أو كلمة السر غير صحيحة",
+  "errorEmailTaken": "هذا البريد مسجّل من قبل. جرّب الدخول",
+  "errorRateLimited": "محاولات كثيرة. انتظر قليلًا ثم جرّب مرة ثانية",
+  "errorOffline": "لا يوجد اتصال. تأكد من الإنترنت وجرّب مرة ثانية",
+  "errorUnknown": "صار خطأ عندنا. جرّب مرة ثانية بعد قليل",
+  "sessionExpired": "انتهت جلستك. ادخل مرة ثانية",
+  "homeTitle": "منتجاتي",
+  "homeEmptyTitle": "لا توجد منتجات بعد",
+  "homeEmptyBody": "هنا ستظهر أجهزتك، والأقرب لانتهاء الكفالة أولًا",
+  "logout": "تسجيل الخروج",
+  "welcomeTitle": "لا تضيّع كفالة بعد اليوم",
+  "welcomeBody": "كفالتي يحفظ فواتير أجهزتك ويعرف متى تنتهي كفالة كل جهاز.",
+  "stepScanTitle": "صوّر الفاتورة",
+  "stepScanBody": "نقرأ منها المتجر والتاريخ، وأنت تراجعها قبل الحفظ.",
+  "stepTrackTitle": "اعرف كم بقي",
+  "stepTrackBody": "كل أجهزتك في قائمة واحدة، والأقرب لانتهاء الكفالة أولًا.",
+  "stepRemindTitle": "نذكّرك قبل الانتهاء",
+  "stepRemindBody": "قبل 30 يومًا ثم قبل 7 أيام، حتى تلحق تصلّح جهازك.",
+  "welcomeRegister": "تسجيل جديد",
+  "welcomeLogin": "تسجيل الدخول",
+  "back": "رجوع",
+  "fullNameLabel": "الاسم الكامل",
+  "fullNameInvalid": "اكتب اسمك بالحروف، من حرفين إلى 80",
+  "countryLabel": "الدولة",
+  "phoneLabel": "رقم الهاتف",
+  "phoneHint": "رقم دولة ثانية؟ ابدأه بعلامة +",
+  "phoneInvalid": "الرقم غير صحيح. تأكد من الدولة وعدد الأرقام",
+  "confirmPasswordLabel": "تأكيد كلمة السر",
+  "passwordsDiffer": "كلمتا السر غير متطابقتين",
+  "photoAdd": "أضف صورتك",
+  "photoChange": "غيّر الصورة",
+  "photoOptional": "اختيارية",
+  "photoCamera": "التقط صورة",
+  "photoGallery": "اختر من الصور",
+  "photoRemove": "احذف الصورة",
+  "photoAccessDenied": "ما قدرنا نفتح الكاميرا أو الصور. فعّل الإذن من إعدادات الهاتف",
+  "photoInvalid": "هذه الصورة لا تعمل. جرّب صورة ثانية",
+  "photoSaved": "تم حفظ صورتك",
+  "photoRemoved": "تم حذف صورتك",
+  "photoFailedAfterRegister": "حسابك جاهز، لكن الصورة لم تُرفع. افتح «حسابي» لتجرّب مرة ثانية",
+  "profilePhoto": "صورتك الشخصية",
+  "errorCheckFields": "بعض المعلومات غير صحيحة. راجعها وجرّب مرة ثانية",
+  "cancel": "إلغاء",
+  "retry": "جرّب مرة ثانية",
+  "undo": "تراجع",
+  "edit": "تعديل",
+  "delete": "حذف",
+  "save": "حفظ",
+  "errorLoad": "ما قدرنا نفتح منتجاتك المحفوظة",
+  "errorSave": "ما انحفظ. جرّب مرة ثانية",
+  "addProduct": "أضف منتج",
+  "editProduct": "تعديل المنتج",
+  "searchHint": "ابحث بالاسم أو المتجر أو الرقم التسلسلي",
+  "clearSearch": "امسح البحث",
+  "filterAll": "الكل",
+  "statusValid": "سارية",
+  "statusSoon": "تنتهي قريبًا",
+  "statusExpired": "منتهية",
+  "summarySoon": "{count, plural, =1{كفالة واحدة تنتهي خلال 30 يومًا} =2{كفالتان تنتهيان خلال 30 يومًا} few{{count} كفالات تنتهي خلال 30 يومًا} many{{count} كفالة تنتهي خلال 30 يومًا} other{{count} كفالة تنتهي خلال 30 يومًا}}",
+  "@summarySoon": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "summaryValid": "لا كفالة تنتهي خلال 30 يومًا",
+  "daysLeft": "{count, plural, =0{تنتهي اليوم} =1{باقي يوم واحد} =2{باقي يومان} few{باقي {count} أيام} many{باقي {count} يومًا} other{باقي {count} يوم}}",
+  "@daysLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "monthsLeft": "{count, plural, =1{باقي شهر واحد} =2{باقي شهران} few{باقي {count} أشهر} many{باقي {count} شهرًا} other{باقي {count} شهر}}",
+  "@monthsLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "endedDaysAgo": "{count, plural, =1{انتهت أمس} =2{انتهت قبل يومين} few{انتهت قبل {count} أيام} many{انتهت قبل {count} يومًا} other{انتهت قبل {count} يوم}}",
+  "@endedDaysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "endedMonthsAgo": "{count, plural, =1{انتهت قبل شهر} =2{انتهت قبل شهرين} few{انتهت قبل {count} أشهر} many{انتهت قبل {count} شهرًا} other{انتهت قبل {count} شهر}}",
+  "@endedMonthsAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noResultsTitle": "لا توجد نتائج",
+  "noResultsBody": "جرّب كلمة ثانية أو اعرض كل المنتجات",
+  "showAll": "اعرض الكل",
+  "categoryPhones": "هواتف",
+  "categoryComputers": "كمبيوتر",
+  "categoryTvAudio": "تلفزيون وصوتيات",
+  "categoryHomeAppliances": "أجهزة منزلية",
+  "categoryKitchen": "مطبخ",
+  "categoryTools": "عدد وأدوات",
+  "categoryOther": "أخرى",
+  "nameLabel": "اسم المنتج",
+  "nameHint": "مثلًا: ثلاجة المطبخ",
+  "nameRequired": "اكتب اسم المنتج",
+  "categoryLabel": "النوع",
+  "purchaseDateLabel": "تاريخ الشراء",
+  "purchaseDateHint": "اختر التاريخ",
+  "purchaseDateRequired": "اختر تاريخ الشراء",
+  "warrantyLabel": "مدة الكفالة",
+  "warrantyOther": "مدة أخرى",
+  "warrantyMonthsLabel": "عدد الأشهر",
+  "warrantyRequired": "اختر مدة الكفالة",
+  "warrantyInvalid": "اكتب رقمًا من 1 إلى 600",
+  "warrantyMonths": "{count, plural, =1{شهر واحد} =2{شهران} few{{count} أشهر} many{{count} شهرًا} other{{count} شهر}}",
+  "@warrantyMonths": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "warrantyYears": "{count, plural, =1{سنة} =2{سنتان} few{{count} سنوات} many{{count} سنة} other{{count} سنة}}",
+  "@warrantyYears": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "warrantyEndsOn": "تنتهي الكفالة في {date}",
+  "@warrantyEndsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "moreDetails": "معلومات إضافية، اختيارية",
+  "storeLabel": "المتجر",
+  "priceLabel": "السعر",
+  "priceInvalid": "اكتب السعر بالأرقام، مثل 12.5",
+  "currencyLabel": "العملة",
+  "serialLabel": "الرقم التسلسلي",
+  "notesLabel": "ملاحظات",
+  "discardTitle": "تترك التعديلات؟",
+  "discardBody": "ما كتبته لن يُحفظ",
+  "discardAction": "اتركها",
+  "keepEditing": "أكمل التعديل",
+  "productDeleted": "تم حذف {name}",
+  "@productDeleted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "productMissingTitle": "المنتج غير موجود",
+  "productMissingBody": "ربما حذفته من قبل",
+  "backHome": "ارجع إلى منتجاتي",
+  "warrantyEndLabel": "نهاية الكفالة",
+  "remindersLabel": "التذكيرات",
+  "reminderNone": "لا يوجد تذكير قادم",
+  "reminderBody": "{count, plural, =1{باقي يوم واحد على نهاية الكفالة. إذا في عطل، راجع المتجر الآن} few{باقي {count} أيام على نهاية الكفالة. إذا في عطل، راجع المتجر الآن} many{باقي {count} يومًا على نهاية الكفالة. إذا في عطل، راجع المتجر الآن} other{باقي {count} يوم على نهاية الكفالة. إذا في عطل، راجع المتجر الآن}}",
+  "@reminderBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reminderChannelName": "تذكيرات الكفالة",
+  "remindersOff": "الإشعارات مغلقة، ولن يصلك تذكير قبل انتهاء الكفالة",
+  "remindersTurnOn": "فعّل الإشعارات",
+  "logoutTitle": "تسجيل الخروج؟",
+  "logoutBody": "منتجاتك محفوظة في حسابك، وترجع عندما تسجّل الدخول",
+  "logoutConfirm": "اخرج",
+  "scanTitle": "صوّر الفاتورة",
+  "scanBody": "نقرأ منها البيانات، وأنت تراجعها قبل الحفظ",
+  "scanCamera": "افتح الكاميرا",
+  "scanManual": "اكتب البيانات بنفسك",
+  "scanReading": "نقرأ الفاتورة",
+  "scanOtherImage": "اختر صورة ثانية",
+  "scanUnavailable": "قراءة الفواتير لا تعمل الآن. اكتب البيانات بنفسك أو جرّب لاحقًا",
+  "reviewTitle": "راجع البيانات",
+  "scanReview": "هذا ما قرأناه من الفاتورة. راجعه وأكمل الناقص قبل الحفظ",
+  "scanNothing": "لم نستطع قراءة الفاتورة. اكتب البيانات بنفسك، والصورة ستُحفظ معها",
+  "scanSample": "هذه بيانات تجريبية وليست من فاتورتك، لأن قراءة الفواتير غير مفعّلة على الخادم",
+  "scanCheck": "تأكد منه، قد لا يكون صحيحًا",
+  "receiptImage": "صورة الفاتورة",
+  "receiptOpen": "افتح صورة الفاتورة",
+  "receiptAdd": "أضف صورة الفاتورة",
+  "receiptChange": "غيّر صورة الفاتورة",
+  "receiptMissing": "صورة الفاتورة غير متوفرة",
+  "zoomIn": "تكبير",
+  "zoomOut": "تصغير",
+  "syncSaved": "محفوظ في حسابك",
+  "syncSaving": "نحفظ التغييرات في حسابك",
+  "syncOffline": "لا يوجد اتصال. منتجاتك ظاهرة من هاتفك",
+  "syncWaiting": "محفوظ على هاتفك، وينتقل إلى حسابك عند الاتصال",
+  "syncFailed": "لم نحفظ كل شيء في حسابك بعد. سنجرّب مرة ثانية",
+  "syncLoading": "نحضر منتجاتك",
+  "receiptWaiting": "صورة الفاتورة محفوظة في حسابك، وتظهر هنا عند الاتصال",
+  "issuesNotice": "{count, plural, =1{منتج واحد يحتاج قرارك} =2{منتجان يحتاجان قرارك} few{{count} منتجات تحتاج قرارك} other{{count} منتجًا يحتاج قرارك}}",
+  "@issuesNotice": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "issuesOpen": "راجع التغييرات",
+  "issuesTitle": "تغييرات للمراجعة",
+  "issuesDone": "لا يوجد شيء للمراجعة",
+  "issuesDoneBody": "لا توجد تغييرات تحتاج قرارك",
+  "issueChanged": "تغيّر على جهاز آخر قبل أن يصل تعديلك، فأبقينا القيمة المحفوظة",
+  "issueDeleted": "حُذف المنتج من جهاز آخر قبل أن يصل تعديلك",
+  "issueRejected": "لم يُحفظ آخر تعديل في حسابك، لكنه ما زال على هاتفك. عدّل المنتج واحفظه من جديد",
+  "issueYours": "تعديلك: {value}",
+  "@issueYours": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "issueSaved": "المحفوظ: {value}",
+  "@issueSaved": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "issueUseMine": "استعد تعديلي",
+  "issueKeepSaved": "أبقِ المحفوظ",
+  "issueRestoreProduct": "استعد المنتج مع تعديلي",
+  "issueKeepDeleted": "اتركه محذوفًا",
+  "issueDismiss": "حسنًا",
+  "issueEmpty": "فارغ",
+  "issueNoImage": "بدون صورة",
+  "issueHasImage": "صورة أخرى",
+  "logoutUnsent": "عندك تغييرات لم تُحفظ في حسابك بعد. إذا خرجت الآن ستضيع",
+  "logoutAnyway": "احذفها واخرج",
+  "menu": "القائمة",
+  "myPage": "حسابي",
+  "settings": "الإعدادات",
+  "editProfile": "تعديل بياناتي",
+  "profileSaved": "تم حفظ بياناتك",
+  "savedProducts": "المنتجات المحفوظة",
+  "memberSince": "حسابك منذ",
+  "changePassword": "تغيير كلمة السر",
+  "changePasswordBody": "بعد التغيير نسجّل خروجك من أجهزتك الأخرى",
+  "currentPasswordLabel": "كلمة السر الحالية",
+  "newPasswordLabel": "كلمة السر الجديدة",
+  "passwordUnchanged": "اختر كلمة سر مختلفة عن الحالية",
+  "passwordChanged": "تغيّرت كلمة السر",
+  "errorWrongPassword": "كلمة السر الحالية غير صحيحة",
+  "deleteAccount": "حذف الحساب",
+  "deleteAccountTitle": "تحذف حسابك نهائيًا؟",
+  "deleteAccountBody": "نحذف بياناتك ومنتجاتك وصور فواتيرك من كل مكان، ولا يمكن استعادتها",
+  "deleteAccountConfirm": "احذف حسابي",
+  "deletingAccount": "نحذف حسابك",
+  "accountDeleted": "تم حذف حسابك",
+  "languageTitle": "اللغة",
+  "themeTitle": "المظهر",
+  "themeSystem": "مثل الهاتف",
+  "themeLight": "فاتح",
+  "themeDark": "داكن",
+  "reminderTimesTitle": "موعد التذكير",
+  "reminderTimesBody": "نذكّرك الساعة 10 صباحًا قبل انتهاء الكفالة بـ:",
+  "reminderTimesNone": "لن يصلك أي تذكير. اختر موعدًا واحدًا على الأقل",
+  "daysBefore": "{count, plural, =1{يوم واحد} few{{count} أيام} many{{count} يومًا} other{{count} يوم}}",
+  "@daysBefore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lockSettingTitle": "قفل التطبيق",
+  "lockSettingBody": "نطلب البصمة أو الوجه أو رمز الهاتف عند الفتح، وبعد دقيقة خارج التطبيق",
+  "lockSwitch": "اقفل التطبيق",
+  "lockUnavailable": "فعّل قفل الشاشة في إعدادات هاتفك أولًا",
+  "lockTitle": "كفالتي مقفل",
+  "lockReason": "أكّد أنك صاحب الهاتف",
+  "lockFailed": "لم نتأكد منك. جرّب مرة ثانية بعد قليل",
+  "lockOpen": "افتح القفل",
+  "exportTitle": "تصدير منتجاتك",
+  "exportBody": "ملف جدول يفتح في Excel، بدون صور الفواتير",
+  "exportAction": "صدّر المنتجات",
+  "exportStatus": "حالة الكفالة",
+  "exportEmpty": "لا توجد منتجات للتصدير",
+  "exportFailed": "ما قدرنا نجهّز الملف. جرّب مرة ثانية",
+  "nextToEnd": "أقرب كفالة للانتهاء",
+  "coveredValue": "قيمة أجهزتك المكفولة",
+  "coveredValueSome": "المنتجات التي بلا سعر غير محسوبة",
+  "timelineTitle": "متى تنتهي كفالاتك",
+  "today": "اليوم"
+}

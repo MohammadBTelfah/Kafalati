@@ -1,0 +1,10 @@
+**/node_modules
+**/dist
+**/coverage
+**/.env
+**/.env.*
+.git
+docs
+apps/mobile
+apps/web/*
+!apps/web/package.json

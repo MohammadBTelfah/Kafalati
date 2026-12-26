@@ -1,0 +1,41 @@
+name: kafalati
+
+services:
+  mongo:
+    image: mongo:9.0
+    command: ['mongod', '--replSet', 'rs0', '--bind_ip_all']
+    # No published port: only the API container can reach this passwordless dev database.
+    volumes:
+      - mongo-data:/data/db
+    healthcheck:
+      # Creates the single-node replica set on first start, then waits for a primary.
+      test:
+        - CMD
+        - mongosh
+        - --quiet
+        - --eval
+        - |
+          try { rs.status() } catch { rs.initiate({ _id: 'rs0', members: [{ _id: 0, host: 'mongo:27017' }] }) }
+          quit(db.hello().isWritablePrimary ? 0 : 1)
+      interval: 5s
+      timeout: 10s
+      retries: 12
+      start_period: 10s
+
+  api:
+    build:
+      context: .
+      dockerfile: apps/api/Dockerfile
+    env_file: apps/api/.env
+    environment:
+      NODE_ENV: production
+      PORT: 4000
+      MONGODB_URI: mongodb://mongo:27017/kafalati?replicaSet=rs0
+    ports:
+      - '127.0.0.1:4000:4000'
+    depends_on:
+      mongo:
+        condition: service_healthy
+
+volumes:
+  mongo-data:

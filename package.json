@@ -1,0 +1,12 @@
+{
+  "name": "kafalati",
+  "private": true,
+  "workspaces": ["apps/api", "apps/web"],
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "api:dev": "npm run dev -w @kafalati/api",
+    "api:check": "npm run check -w @kafalati/api",
+    "web:dev": "npm run dev -w @kafalati/web",
+    "web:check": "npm run check -w @kafalati/web"
+  }
+}
