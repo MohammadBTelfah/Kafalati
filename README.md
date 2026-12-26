@@ -2,6 +2,8 @@
 
 Keep purchase receipts and get a reminder before a warranty ends. Arabic first, works offline.
 
+[Website](https://kafalati.vercel.app) | [Download for Android](https://github.com/MohammadBTelfah/Kafalati/releases/latest)
+
 Photograph a receipt once. Kafalati reads the store, date and price, and you review them before saving.
 It then counts down each warranty and reminds you 30 days and 7 days before the end. Everything works
 without a connection, and syncs when there is one.
