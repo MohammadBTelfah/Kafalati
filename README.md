@@ -2,13 +2,17 @@
 
 Keep purchase receipts and get a reminder before a warranty ends. Arabic first, works offline.
 
-[Website](https://kafalati.vercel.app) | [Download for Android](https://github.com/MohammadBTelfah/Kafalati/releases/latest)
+| Live | Link |
+|---|---|
+| Website | [Arabic](https://kafalati.vercel.app), [English](https://kafalati.vercel.app/en) |
+| Android app | [Download the APK](https://github.com/MohammadBTelfah/Kafalati/releases/latest/download/kafalati.apk) |
+| API | [Status](https://kafalati-api.onrender.com/health). The first request can take about a minute. |
 
 Photograph a receipt once. Kafalati reads the store, date and price, and you review them before saving.
 It then counts down each warranty and reminds you 30 days and 7 days before the end. Everything works
 without a connection, and syncs when there is one.
 
-![Landing page in Arabic, with a paper receipt next to the headline](docs/screenshots/landing.png)
+[![Landing page in Arabic, with a paper receipt next to the headline](docs/screenshots/landing.png)](https://kafalati.vercel.app)
 
 | Home | Products | Details |
 |:---:|:---:|:---:|
@@ -53,7 +57,9 @@ You need Docker.
 
 1. Copy `apps/api/.env.example` to `apps/api/.env`.
 2. Fill in the two secrets. The file shows the command that generates them.
-3. Run `docker compose up --build`, then open <http://localhost:4000/health>.
+3. Run `docker compose up --build`. The API listens on port 4000, and `/health` shows its status.
+
+The public API is at <https://kafalati-api.onrender.com/health>.
 
 ### Reading receipts
 
@@ -87,14 +93,16 @@ Start the API, then follow the [mobile README](apps/mobile/README.md).
 
 ## Run the landing page
 
-You need Node.js 24 or later. The API is not needed.
+The page is live at <https://kafalati.vercel.app>, and in English at <https://kafalati.vercel.app/en>.
+
+To work on it, you need Node.js 24 or later. The API is not needed.
 
 ```sh
 npm ci
 npm run web:dev
 ```
 
-Open <http://localhost:3000> for Arabic, or <http://localhost:3000/en> for English. To show the
+The command prints the address of your own copy. To show the
 download and GitHub buttons, copy `apps/web/.env.example` to `apps/web/.env` and fill in the links.
 
 `npm run web:check` runs lint, type-check, the build and the browser tests. Run
