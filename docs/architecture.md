@@ -13,7 +13,7 @@ flowchart LR
   WEB[Next.js landing page]
 ```
 
-All parts are built. Deployment arrives in the last phase.
+How each part goes online is described in [deployment.md](deployment.md).
 
 ## API layout
 
@@ -228,3 +228,7 @@ app draws the same shape in `BrandMark`, and Android uses it as a vector for the
 | Landing page is rendered for each request | A strict content security policy needs a new nonce each time. The page is small, so this is quick. |
 | `eslint-config-next` is not used | It brings an outdated ESLint. Next's own rules are added directly instead. |
 | Sample receipts on the landing page | They show what the app does. The store and prices are invented, and no real brand appears. |
+| Render for the API, not serverless functions | Rate limits and the image cleanup live in the memory of one running process. |
+| The app waits up to 90 seconds for an answer | A free server sleeps, and needs about a minute to wake up. Without a connection, the app still knows within 10 seconds. |
+| Without the signing key, a release APK is unsigned | A debug key would make an APK that can never be updated. |
+| APK on GitHub Releases, not Google Play | It needs no paid developer account. |

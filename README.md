@@ -2,12 +2,48 @@
 
 Keep purchase receipts and get a reminder before a warranty ends. Arabic first, works offline.
 
-**Status:** phase 7 of 8. In the app you can register with a photo, photograph a receipt and review
-what was read, or add products by hand, search and filter them, and get reminders before a warranty
-ends. Everything works offline, and products and receipt images are synced between the user's
-devices. My page changes the profile, the photo and the password, or deletes the account. Settings
-has the language, theme, reminder times, app lock and export. The landing page tells the same story
-in Arabic and English. Deployment and the release APK come next.
+Photograph a receipt once. Kafalati reads the store, date and price, and you review them before saving.
+It then counts down each warranty and reminds you 30 days and 7 days before the end. Everything works
+without a connection, and syncs when there is one.
+
+![Landing page in Arabic, with a paper receipt next to the headline](docs/screenshots/landing.png)
+
+| Home | Products | Details |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/home.png" width="240" alt="Home page with the warranty that ends first, the value of covered devices and a timeline"> | <img src="docs/screenshots/list.png" width="240" alt="Product list with search, filters and the time left for each warranty"> | <img src="docs/screenshots/details.png" width="240" alt="Product page shaped like a receipt, with 12 days left"> |
+| **Dark** | **English** | **Welcome** |
+| <img src="docs/screenshots/dark.png" width="240" alt="Home page in the dark theme"> | <img src="docs/screenshots/english.png" width="240" alt="Product page in English in the dark theme"> | <img src="docs/screenshots/welcome.png" width="240" alt="Welcome page that explains the app in three steps"> |
+
+The products in the screenshots are examples.
+
+## What is inside
+
+| Folder | Part | Made with |
+|---|---|---|
+| `apps/mobile` | Android and iOS app | Flutter, Riverpod, Drift |
+| `apps/api` | API | Express, TypeScript, MongoDB, Zod |
+| `apps/web` | Landing page | Next.js, GSAP, Lenis |
+
+```mermaid
+flowchart LR
+  APP[Mobile app with its own database] <-->|Sync| API[API]
+  API --> MONGO[(MongoDB)]
+  API --> IMAGES[(Cloudinary: private images and OCR)]
+  APP -->|Signed upload| IMAGES
+  WEB[Landing page] -->|APK link| RELEASES[GitHub Releases]
+```
+
+Three decisions shaped the project:
+
+- **The phone's database comes first.** Each change is saved on the phone and queued in one
+  transaction, then sent. Repeating a request changes nothing, and a conflict never loses an edit
+  silently. [How sync works](docs/sync.md) has the details.
+- **The user confirms what was read.** Reading a receipt only fills in the form. The original text
+  stays visible, and unclear dates are asked about.
+- **Images go straight to private storage.** The API only signs the upload link, so
+  large photos never pass through it.
+
+The other decisions and their reasons are in [docs/architecture.md](docs/architecture.md).
 
 ## Run the API
 
@@ -66,5 +102,6 @@ The build downloads the font from Google Fonts and serves it from the site itsel
 ## Documentation
 
 - [Architecture and decisions](docs/architecture.md)
+- [Deployment](docs/deployment.md)
 - [How sync works](docs/sync.md)
 - [OpenAPI document](docs/openapi.json)

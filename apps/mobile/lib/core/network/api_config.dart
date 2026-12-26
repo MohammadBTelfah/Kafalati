@@ -21,7 +21,8 @@ Dio createDio(String baseUrl) => Dio(
     baseUrl: baseUrl,
     connectTimeout: const Duration(seconds: 10),
     sendTimeout: const Duration(seconds: 20),
-    receiveTimeout: const Duration(seconds: 20),
+    // A free server sleeps when nobody uses it, and needs about a minute to wake up.
+    receiveTimeout: const Duration(seconds: 90),
     contentType: Headers.jsonContentType,
   ),
 );

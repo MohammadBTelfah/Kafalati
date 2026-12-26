@@ -12,4 +12,8 @@ export const links = () => ({ apk: httpsUrl('APK_URL'), github: httpsUrl('GITHUB
 
 export type Links = ReturnType<typeof links>;
 
-export const siteUrl = () => new URL(process.env.SITE_URL || 'http://localhost:3000');
+/** Vercel sets its own variable to the main address of the project. */
+export function siteUrl() {
+  const { SITE_URL, VERCEL_PROJECT_PRODUCTION_URL: vercel } = process.env;
+  return new URL(SITE_URL || (vercel ? `https://${vercel}` : 'http://localhost:3000'));
+}
